@@ -2,15 +2,17 @@
 
 **Builder | Portland, OR**
 
-Building since 2010: online stores, hands-on trades and contracting crews, and now practical systems and software that take recurring busywork off a business owner's plate.
+I build local-first AI agent systems, desktop control planes, and practical tools that take busywork off a business owner's plate.
 
 ---
 
-## Live Projects & Tools
+## Live Projects & Open Source
 
-- **[heathrowandrews.dev](https://heathrowandrews.dev)** · How I build, fixed-scope two-week systems pilots ($750), and current software on the bench
-- **[heathrowandrews.com](https://heathrowandrews.com)** · My story, woodworking, and backyard garden & DIY projects
-- **[Usage HUD](https://hud.thaliabloom.com)** ([source](https://github.com/Thalia-Bloom/usage-hud)) · Native macOS menu-bar meter for Claude, Codex, Gemini, Grok, and local models
+- **[Slime Mold Protocol (SMP)](https://github.com/heathrowandrews/slime-mold-protocol)** · Local-first chemotaxis steering for AI agent teams using Food, Scent, Cut, and Burn signals (MIT, pure Python standard library)
+- **[Owner's Desk](https://github.com/heathrowandrews/owners-desk)** · Local XP-style desktop and approval inbox for AI agents (MIT, pure Python standard library)
+- **[Soil](https://github.com/heathrowandrews/soil)** · Local-first sourced SQLite memory server over MCP with BM25 search and secret guard (MIT, pure Python standard library)
+- **[heathrowandrews.dev](https://heathrowandrews.dev)** · Interactive six-channel portfolio and open-source showcase ([source](https://github.com/heathrowandrews/heathrow-dev))
+- **[Usage HUD](https://hud.thaliabloom.com)** ([source](https://github.com/Thalia-Bloom/usage-hud)) · Native macOS menu-bar meter for AI tool usage limits and reset timers
 - **[Claude Usage Check](https://github.com/Thalia-Bloom/claude-usage-check)** · Free local-only CLI check for official limits, reset times, and pace
 - **[Pattern Stitch](https://stitch.thaliabloom.com)** · Browser tool that combines tiled A4/Letter PDF sewing patterns into one print-shop sheet
 
