@@ -4,6 +4,8 @@
 
 **Builder | Portland, OR**
 
+**My site: [heathrowandrews.com](https://heathrowandrews.com)**
+
 I build local-first AI agent systems, desktop control planes, and practical tools that take busywork off a business owner's plate.
 
 ## How It All Works
